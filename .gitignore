@@ -1,0 +1,25 @@
+# This checkout lives inside a game installation. Default deny at the root.
+/*
+!/.gitignore
+!/README.md
+!/AchievementEnabler/
+!/RandomEnemies5x/
+!/YingtianAcademyCatalog/
+!/Mods/
+
+# Only our three built plugins, never loaders, interop or game DLLs.
+/Mods/*
+!/Mods/AchievementEnabler.dll
+!/Mods/RandomEnemies5x.dll
+!/Mods/YingtianAcademyCatalog.dll
+
+**/bin/
+**/obj/
+**/backups/
+**/__pycache__/
+**/.DS_Store
+**/*.pdb
+**/*.disabled.dll
+**/*.log
+**/.env*
+**/*.user

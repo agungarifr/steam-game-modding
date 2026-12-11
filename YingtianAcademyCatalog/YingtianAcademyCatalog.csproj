@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>10</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Tests/**/*.cs" />
+    <Reference Include="../MelonLoader/Il2CppAssemblies/*.dll" Private="false" />
+    <Reference Include="../MelonLoader/net6/MelonLoader.dll;../MelonLoader/net6/0Harmony.dll;../MelonLoader/net6/Il2CppInterop.Runtime.dll" Private="false" />
+  </ItemGroup>
+</Project>

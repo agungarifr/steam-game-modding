@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../UnifiedMods/ModBuild.props" />
+  <ItemGroup>
+    <Compile Include="../UnifiedMods/PanelMetrics.cs" Link="PanelMetrics.cs" />
+    <Compile Include="../UnifiedMods/PanelShortcut.cs" Link="PanelShortcut.cs" />
+  </ItemGroup>
+</Project>

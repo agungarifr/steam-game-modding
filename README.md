@@ -9,7 +9,9 @@ Each game uses its own branch; this branch is **LongYinLiZhiZhuan**.
 - **[Random Enemies 5x](RandomEnemies5x/README.md)** — changes both maximum random-enemy strength/count sliders from +100% (2x) to +400% (5x), including their underlying difficulty getters.
 - **[Yingtian Academy Catalog](YingtianAcademyCatalog/README.md)** — Academy-only normal-manual catalogue, highest skill tier first, native book pricing and quality rolls, normal restock schedule. Current base data contains 1,043 visible skills.
 
-Source, offline tests, build scripts, native-evidence checks and our compiled plugin DLLs are included. Game binaries/assets, saves, logs, generated IL2CPP assemblies, MelonLoader dependencies and private workspace files are intentionally excluded. Older unrelated local mods are not part of this initial publication.
+The owner's earlier mods are also archived: **EasyAffinity, ExploreMapReveal, LongYinStatEditor, ManualPatience, MapWeatherVisuals, NpcMartialLessons, PlayerAcupointGuard, PracticeExcellent, SectManualExp, UnifiedMods, UnremittingBreakthrough**, plus the custom **MidasDeepSeek** translator endpoint. See [full inventory](MOD_INVENTORY.md) for source/project availability, installation paths and dependency notes.
+
+Source, available offline tests, build scripts, native-evidence checks and our compiled plugin DLLs are included. Game binaries/assets, saves, logs, API keys, translation caches, generated IL2CPP assemblies, MelonLoader dependencies and private workspace files are intentionally excluded. Third-party DragonSong UI and XUnity binaries are not redistributed. [SHA256 checksums](MOD_SHA256SUMS.txt) identify the exact archived installed binaries; source presence is not a claim of byte-identical reproducible builds.
 
 ## Install
 
@@ -33,7 +35,9 @@ dotnet run --project RandomEnemies5x/Tests/Tests.csproj -c Release
 dotnet run --project YingtianAcademyCatalog/Tests/Tests.csproj -c Release
 ```
 
-Plugins target .NET 6; offline tests target .NET 10. `--install` on a build script copies that mod into the local game `Mods/` directory and backs up any existing target DLL. It does not control the game.
+Plugins target .NET 6; offline tests target .NET 10. `--install` on the three newer mods' build scripts copies that mod into the local game `Mods/` directory and backs up any existing target DLL. It does not control the game.
+
+Build the eleven older Melon mods with `bash UnifiedMods/build.sh`. This writes build outputs to `UnifiedMods/staging/`, not the live `Mods/` folder. Their projects share `UnifiedMods/ModBuild.props` and helper source files, so retain the sibling directory layout. The legacy Midas endpoint has source and an installed DLL, but no original project/build file in this archive.
 
 Native verifiers read your local `GameAssembly.dll` (and Academy resources) without executing it. Dependencies: Python `pefile`, `capstone`, and, for Academy, `UnityPy`.
 

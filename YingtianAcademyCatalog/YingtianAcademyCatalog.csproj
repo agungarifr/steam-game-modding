@@ -3,6 +3,7 @@
     <TargetFramework>net6.0</TargetFramework>
     <LangVersion>10</LangVersion>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <DebugType>none</DebugType>
     <NuGetAudit>false</NuGetAudit>
   </PropertyGroup>
   <ItemGroup>

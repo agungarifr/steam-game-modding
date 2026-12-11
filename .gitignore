@@ -6,16 +6,58 @@
 !/RandomEnemies5x/
 !/YingtianAcademyCatalog/
 !/Mods/
+!/EasyAffinity/
+!/ExploreMapReveal/
+!/ManualPatience/
+!/MapWeatherVisuals/
+!/NpcMartialLessons/
+!/PlayerAcupointGuard/
+!/PracticeExcellent/
+!/SectManualExp/
+!/StatEditor/
+!/UnifiedMods/
+!/UnremittingBreakthrough/
+!/Stat Editor.command
+!/MOD_INVENTORY.md
+!/MOD_SHA256SUMS.txt
 
-# Only our three built plugins, never loaders, interop or game DLLs.
+# Explicit owner-authored binaries only, never loaders/interop/third-party mods.
 /Mods/*
 !/Mods/AchievementEnabler.dll
 !/Mods/RandomEnemies5x.dll
 !/Mods/YingtianAcademyCatalog.dll
+!/Mods/EasyAffinity.dll
+!/Mods/ExploreMapReveal.dll
+!/Mods/LongYinStatEditor.dll
+!/Mods/ManualPatience.dll
+!/Mods/MapWeatherVisuals.dll
+!/Mods/NpcMartialLessons.dll
+!/Mods/PlayerAcupointGuard.dll
+!/Mods/PracticeExcellent.dll
+!/Mods/SectManualExp.dll
+!/Mods/UnifiedMods.dll
+!/Mods/UnremittingBreakthrough.dll
+
+# Custom endpoint only. Never publish API keys/config/translation caches.
+!/AutoTranslator/
+/AutoTranslator/*
+!/AutoTranslator/MidasEndpoint.cs
+!/AutoTranslator/README.md
+!/UserLibs/
+/UserLibs/*
+!/UserLibs/Translators/
+/UserLibs/Translators/*
+!/UserLibs/Translators/MidasDeepSeek.dll
 
 **/bin/
 **/obj/
 **/backups/
+**/Backups/
+**/staging/
+**/*.bak
+**/*.before-*
+**/*.key
+**/*.pem
 **/__pycache__/
 **/.DS_Store
 **/*.pdb

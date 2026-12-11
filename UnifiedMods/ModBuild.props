@@ -1,0 +1,15 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>10</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <DebugType>none</DebugType>
+    <NuGetAudit>false</NuGetAudit>
+    <RootDir>$(MSBuildThisFileDirectory)../</RootDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(RootDir)MelonLoader/Il2CppAssemblies/*.dll" Private="false" />
+    <Reference Include="$(RootDir)MelonLoader/net6/MelonLoader.dll;$(RootDir)MelonLoader/net6/0Harmony.dll;$(RootDir)MelonLoader/net6/Il2CppInterop.Runtime.dll" Private="false" />
+    <Compile Include="$(MSBuildThisFileDirectory)Preferences.cs" Link="Preferences.cs" Condition="'$(MSBuildProjectName)' != 'UnifiedMods'" />
+  </ItemGroup>
+</Project>
